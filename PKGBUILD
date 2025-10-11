@@ -1,6 +1,9 @@
-pkgname=(lvm2 device-mapper)
-pkgver=2.03.34
-pkgrel=1
+pkgname=(
+    lvm2
+    device-mapper
+)
+pkgver=2.03.35
+pkgrel=2
 arch=('x86_64')
 url="https://sourceware.org/lvm2/"
 license=('GPL-3.0-or-later')
@@ -9,7 +12,7 @@ makedepends=(
     'libaio'
 )
 source=(https://sourceware.org/ftp/lvm2/LVM2.${pkgver}.tgz)
-sha256sums=(3f4e78e7d6c49228b4d173ea08ebe158873d54457fba7d31d2abebdddd0e75b9)
+sha256sums=(ebf28b3427535e2b5abd9991cd839b61622a0dbfb8c86df0f7af1f69dcaa8371)
 
 build() {
     cd LVM2.${pkgver}
